@@ -1,0 +1,1270 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phim Cách Nhiệt Ngôi Sao - Uy Tín Hàng Đầu Việt Nam</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts Inter & Playfair Display -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        brand: {
+                            navy: '#0B192C',
+                            blue: '#1E3E62',
+                            gold: '#FFD700',
+                            accent: '#F1C40F',
+                            light: '#F8FAFC',
+                            dark: '#1E293B'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-effect {
+            background: rgba(11, 25, 44, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .hero-bg {
+            background-image: linear-gradient(rgba(11, 25, 44, 0.85), rgba(30, 62, 98, 0.9)), url('https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-position: center;
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 15px 30px -10px rgba(30, 62, 98, 0.3);
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0B192C;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1E3E62;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #FFD700;
+        }
+    </style>
+</head>
+<body class="font-sans bg-brand-light text-slate-800 antialiased overflow-x-hidden">
+
+    <!-- Top Bar -->
+    <div class="bg-brand-navy text-slate-300 text-xs py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center space-x-6">
+                <a href="tel:1900633645" class="hover:text-brand-gold transition duration-200">
+                    <i class="fa-solid fa-phone mr-1.5 text-brand-gold"></i>Hotline: 1900 63 36 45
+                </a>
+                <a href="mailto:ngoisao@phimcachnhiet.com.vn" class="hover:text-brand-gold transition duration-200">
+                    <i class="fa-solid fa-envelope mr-1.5 text-brand-gold"></i>ngoisao@phimcachnhiet.com.vn
+                </a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <span class="text-slate-400">Đối tác chiến lược toàn cầu: <strong class="text-white">NDFOS</strong> & <strong class="text-white">GLOBAL</strong></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Header -->
+    <header class="sticky top-0 z-50 bg-brand-navy shadow-lg border-b border-brand-blue/30 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo & Brand Name -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="https://phimcachnhiet.com.vn/" target="_blank" class="flex items-center space-x-3 group">
+                        <div class="relative flex items-center justify-center bg-gradient-to-br from-brand-gold to-yellow-600 p-2.5 rounded-xl shadow-inner group-hover:rotate-12 transition-transform duration-300">
+                            <!-- Custom Shield/Sun SVG Icon -->
+                            <svg class="w-6 h-6 text-brand-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                            </svg>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="text-white font-extrabold tracking-wider text-lg md:text-xl font-sans uppercase">NGÔI SAO</span>
+                            <span class="text-[9px] text-brand-gold font-semibold uppercase tracking-widest -mt-1">PHIM CÁCH NHIỆT</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation Menu -->
+                <nav class="hidden md:flex space-x-6 lg:space-x-8">
+                    <a href="#ve-chung-toi" class="text-slate-200 hover:text-brand-gold font-medium text-sm transition duration-200 py-2">Về Chúng Tôi</a>
+                    <a href="#dich-vu" class="text-slate-200 hover:text-brand-gold font-medium text-sm transition duration-200 py-2">Dịch Vụ</a>
+                    <a href="#thuong-hieu" class="text-slate-200 hover:text-brand-gold font-medium text-sm transition duration-200 py-2">Thương Hiệu</a>
+                    <a href="#dai-ly" class="text-slate-200 hover:text-brand-gold font-medium text-sm transition duration-200 py-2">Hệ Thống Đại Lý</a>
+                    <a href="#cong-trinh" class="text-slate-200 hover:text-brand-gold font-medium text-sm transition duration-200 py-2">Công Trình</a>
+                    <a href="#tin-tuc" class="text-slate-200 hover:text-brand-gold font-medium text-sm transition duration-200 py-2">Sự Kiện</a>
+                </nav>
+
+                <!-- Contact CTA / Actions -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-gold border border-brand-gold/40 hover:bg-brand-gold hover:text-brand-navy px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-300">
+                        Ghé Thăm Website <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-xs"></i>
+                    </a>
+                    <a href="#tu-van" class="bg-gradient-to-r from-brand-gold to-yellow-500 hover:from-yellow-400 hover:to-brand-gold text-brand-navy px-5 py-2 rounded-lg text-sm font-bold shadow-md transition-all duration-300 flex items-center space-x-1.5">
+                        <i class="fa-solid fa-headset"></i>
+                        <span>Tư Vấn Ngay</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-slate-300 hover:text-white focus:outline-none focus:text-white" aria-label="Toggle menu">
+                        <svg class="h-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden by Default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-brand-navy border-t border-brand-blue px-4 pt-2 pb-6 space-y-3 shadow-inner">
+            <a href="#ve-chung-toi" class="block text-slate-200 hover:text-brand-gold font-medium text-base py-1">Về Chúng Tôi</a>
+            <a href="#dich-vu" class="block text-slate-200 hover:text-brand-gold font-medium text-base py-1">Dịch Vụ</a>
+            <a href="#thuong-hieu" class="block text-slate-200 hover:text-brand-gold font-medium text-base py-1">Thương Hiệu</a>
+            <a href="#dai-ly" class="block text-slate-200 hover:text-brand-gold font-medium text-base py-1">Hệ Thống Đại Lý</a>
+            <a href="#cong-trinh" class="block text-slate-200 hover:text-brand-gold font-medium text-base py-1">Công Trình</a>
+            <a href="#tin-tuc" class="block text-slate-200 hover:text-brand-gold font-medium text-base py-1">Sự Kiện</a>
+            <div class="pt-4 border-t border-brand-blue flex flex-col gap-3">
+                <a href="https://phimcachnhiet.com.vn/" target="_blank" class="w-full text-center text-brand-gold border border-brand-gold/40 hover:bg-brand-gold hover:text-brand-navy py-2 rounded-lg text-sm font-semibold transition-all">
+                    Ghé Thăm Website <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-xs"></i>
+                </a>
+                <a href="#tu-van" class="w-full text-center bg-brand-gold text-brand-navy py-2 rounded-lg text-sm font-bold shadow-md">
+                    <i class="fa-solid fa-headset mr-1"></i> Tư Vấn Ngay
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Slider / Section -->
+    <section class="hero-bg text-white relative py-20 lg:py-36 flex items-center overflow-hidden">
+        <!-- Floating shapes for visuals -->
+        <div class="absolute inset-0 bg-gradient-to-r from-brand-navy via-brand-navy/65 to-transparent z-1"></div>
+        <div class="absolute bottom-0 left-0 right-0 h-24 bg-gradient-to-t from-brand-light to-transparent"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center space-x-2 bg-brand-gold/15 border border-brand-gold/30 px-3 py-1.5 rounded-full">
+                        <span class="w-2.5 h-2.5 bg-brand-gold rounded-full animate-ping"></span>
+                        <span class="text-brand-gold text-xs font-bold tracking-widest uppercase">Nhập Khẩu Mỹ & Hàn Quốc</span>
+                    </div>
+                    
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight uppercase font-sans">
+                        LỚN MẠNH NHỜ <br class="hidden sm:inline">
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-gold to-yellow-400">NIỀM TIN</span> CỦA KHÁCH HÀNG
+                    </h1>
+                    
+                    <p class="text-slate-300 text-base sm:text-lg max-w-xl leading-relaxed">
+                        Bằng các sản phẩm uy tín, chất lượng được sản xuất từ nhà máy TOP đầu tại Mỹ và Hàn Quốc, Công ty Phim cách nhiệt Ngôi Sao đã và đang là địa chỉ dán phim cách nhiệt uy tín được nhiều khách hàng doanh nghiệp, cá nhân trong và ngoài nước tin dùng.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#tu-van" class="bg-gradient-to-r from-brand-gold to-yellow-500 hover:from-yellow-400 hover:to-brand-gold text-brand-navy px-8 py-4 rounded-xl font-bold shadow-lg shadow-brand-gold/10 transform hover:-translate-y-1 transition-all duration-300 flex items-center space-x-2">
+                            <span>Liên Hệ Tư Vấn</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="border-2 border-slate-300/30 hover:border-brand-gold hover:bg-white/5 backdrop-blur-sm px-8 py-4 rounded-xl font-bold transition-all duration-300 flex items-center space-x-2">
+                            <span>Xem Chi Tiết Sản Phẩm</span>
+                            <i class="fa-solid fa-circle-info"></i>
+                        </a>
+                    </div>
+
+                    <!-- Live Stats Widget -->
+                    <div class="grid grid-cols-3 gap-4 pt-8 border-t border-slate-700/50 max-w-lg">
+                        <div>
+                            <span class="block text-2xl sm:text-3xl font-extrabold text-brand-gold">19+</span>
+                            <span class="text-xs text-slate-400">Năm Kinh Nghiệm</span>
+                        </div>
+                        <div>
+                            <span class="block text-2xl sm:text-3xl font-extrabold text-brand-gold">10k+</span>
+                            <span class="text-xs text-slate-400">Khách Hàng Đồng Hành</span>
+                        </div>
+                        <div>
+                            <span class="block text-2xl sm:text-3xl font-extrabold text-brand-gold">1000+</span>
+                            <span class="text-xs text-slate-400">Đại Lý Toàn Quốc</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dynamic Instant Quote Interactive Card -->
+                <div class="lg:col-span-5 bg-white/10 backdrop-blur-md border border-white/10 rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+                    <div class="absolute top-4 right-4 bg-brand-gold text-brand-navy text-[10px] font-bold px-2 py-1 rounded">MỚI NHẤT 2026</div>
+                    <h3 class="text-xl font-bold text-white mb-2 flex items-center gap-2">
+                        <i class="fa-solid fa-calculator text-brand-gold"></i> Tính Toán Chi Phí Dự Kiến
+                    </h3>
+                    <p class="text-slate-300 text-xs mb-6">Nhận ước lượng chi phí nhanh cho xe ô tô hoặc công trình nhà kính của bạn.</p>
+                    
+                    <!-- Quote Tool Tabs -->
+                    <div class="flex space-x-2 mb-6 bg-brand-navy/40 p-1.5 rounded-lg border border-white/5">
+                        <button onclick="switchQuoteTab('car')" id="tab-car" class="flex-1 py-2 text-center text-xs font-bold rounded-md bg-brand-gold text-brand-navy transition-all duration-300">
+                            Phim Ô Tô
+                        </button>
+                        <button onclick="switchQuoteTab('home')" id="tab-home" class="flex-1 py-2 text-center text-xs font-bold rounded-md text-slate-300 hover:text-white transition-all duration-300">
+                            Nhà Kính / Văn Phòng
+                        </button>
+                    </div>
+
+                    <!-- Car Calculator Section -->
+                    <div id="calc-car" class="space-y-4">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Phân loại xe ô tô</label>
+                            <select id="car-type" class="w-full bg-brand-navy/60 border border-slate-600 rounded-lg py-2.5 px-3 text-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-gold">
+                                <option value="4">Xe Sedan 4 Chỗ (Gói Tiêu Chuẩn NTECH)</option>
+                                <option value="4-luxury">Xe Sedan 4 Chỗ (Gói Siêu Cấp CeraMAX)</option>
+                                <option value="7">Xe SUV/MPV 7 Chỗ (Gói Tiêu Chuẩn NTECH)</option>
+                                <option value="7-luxury">Xe SUV/MPV 7 Chỗ (Gói Siêu Cấp CeraMAX)</option>
+                                <option value="global-premium">Gói Cao Cấp Nhất - Global USA (Tất cả xe)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Vị trí dán phim</label>
+                            <select id="car-position" class="w-full bg-brand-navy/60 border border-slate-600 rounded-lg py-2.5 px-3 text-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-gold">
+                                <option value="full">Dán Trọn Gói (Kính sườn + sườn + hậu)</option>
+                                <option value="windshield">Chỉ dán kính lái (Kính chắn gió)</option>
+                                <option value="sides">Chỉ dán kính sườn & hậu</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Home Glass Calculator Section (Hidden initially) -->
+                    <div id="calc-home" class="space-y-4 hidden">
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Diện tích kính (m²)</label>
+                            <input type="number" id="glass-area" value="15" min="1" class="w-full bg-brand-navy/60 border border-slate-600 rounded-lg py-2.5 px-3 text-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-gold" placeholder="Ví dụ: 15">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-slate-300 mb-1.5">Yêu cầu ưu tiên</label>
+                            <select id="home-option" class="w-full bg-brand-navy/60 border border-slate-600 rounded-lg py-2.5 px-3 text-white text-sm focus:outline-none focus:ring-2 focus:ring-brand-gold">
+                                <option value="ntech">Cách nhiệt tiêu chuẩn (Phim NTECH Hàn Quốc)</option>
+                                <option value="ceramax">Cách nhiệt siêu cao cấp (Ceramic CeraMAX)</option>
+                                <option value="safety">Phim bảo vệ kính chuyên dụng chống vỡ</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-6 border-t border-white/10 flex items-center justify-between">
+                        <div>
+                            <span class="block text-[10px] text-slate-400 uppercase tracking-widest">Giá ước tính khoảng</span>
+                            <span id="price-result" class="text-xl sm:text-2xl font-bold text-brand-gold">4.500.000đ - 7.500.000đ</span>
+                        </div>
+                        <button onclick="submitQuote()" class="bg-brand-gold hover:bg-yellow-400 text-brand-navy font-bold text-xs py-2.5 px-4 rounded-lg shadow-md transition-all">
+                            Nhận Báo Giá Chi Tiết
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="ve-chung-toi" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-blue uppercase tracking-widest text-sm font-extrabold">Về Chúng Tôi</span>
+                <h2 class="text-3xl md:text-4xl font-black mt-2 text-brand-navy">VỊ THẾ DẪN ĐẦU NGÀNH PHIM CÁCH NHIỆT TẠI VIỆT NAM</h2>
+                <div class="w-24 h-1 bg-brand-gold mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Intro text Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+                <div class="space-y-6">
+                    <h3 class="text-2xl font-bold text-brand-blue">Phân Phối & Thi Công Phim Cách Nhiệt Hàng Đầu</h3>
+                    <p class="text-slate-600 leading-relaxed text-justify">
+                        Với tầm nhìn trở thành đơn vị chuyên nghiệp hàng đầu về phân phối và lắp đặt phim chống nóng, cách nhiệt tại Việt Nam. Chúng tôi là đối tác chiến lược của các nhà máy sản xuất phim lớn nhất thế giới <strong>NDFOS tại Hàn Quốc</strong> và <strong>GLOBAL tại Mỹ</strong>.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed text-justify">
+                        Từ đó, đóng góp vào xu hướng bảo vệ môi trường bằng việc giới thiệu tính năng – ứng dụng ưu việt của phim chống nóng, cách nhiệt cho ô tô, nhà kính, đặc biệt là các tòa cao ốc có mặt ngoài sử dụng nhiều kính. Mang tới cho người tiêu dùng Giải pháp “Tiết kiệm năng lượng” tối ưu với mức “Đầu tư hợp lý” và “Hiệu quả dài lâu”.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed text-justify">
+                        Ngôi Sao phát triển bền vững trong giá trị nhân văn nhằm hướng đến mục tiêu Trường tồn và Tỏa sáng. Những giá trị nhân văn luôn là kim chỉ nam cho mọi hoạt động của công ty.
+                    </p>
+                    <div class="pt-2 flex space-x-4">
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="inline-flex items-center space-x-2 text-brand-blue font-bold hover:text-brand-gold transition duration-200">
+                            <span>Tìm hiểu sâu hơn về lịch sử</span>
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Core Values Graphic Card Container -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <div class="bg-brand-light p-6 rounded-2xl border border-slate-100 flex flex-col justify-between text-center card-hover transition-all duration-300">
+                        <div class="bg-blue-100 text-brand-blue w-12 h-12 rounded-xl flex items-center justify-center mx-auto mb-4 text-xl font-bold shadow-sm">
+                            TÍN
+                        </div>
+                        <h4 class="font-bold text-brand-navy mb-2">Chữ TÍN</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Luôn dùng chữ TÍN để giao tiếp, giữ trọn cam kết chất lượng với đối tác và khách hàng toàn quốc.</p>
+                    </div>
+
+                    <div class="bg-brand-light p-6 rounded-2xl border border-slate-100 flex flex-col justify-between text-center card-hover transition-all duration-300">
+                        <div class="bg-amber-100 text-amber-600 w-12 h-12 rounded-xl flex items-center justify-center mx-auto mb-4 text-xl font-bold shadow-sm">
+                            TÂM
+                        </div>
+                        <h4 class="font-bold text-brand-navy mb-2">Chữ TÂM</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Dùng cái TÂM sáng để đối đãi trên thương trường, cung cấp giải pháp thiết thực bảo vệ môi trường.</p>
+                    </div>
+
+                    <div class="bg-brand-light p-6 rounded-2xl border border-slate-100 flex flex-col justify-between text-center card-hover transition-all duration-300">
+                        <div class="bg-emerald-100 text-emerald-600 w-12 h-12 rounded-xl flex items-center justify-center mx-auto mb-4 text-xl font-bold shadow-sm">
+                            ĐẠO
+                        </div>
+                        <h4 class="font-bold text-brand-navy mb-2">ĐẠO LÝ</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Cư xử có trước có sau, chăm lo đời sống CBNV và hỗ trợ cộng đồng đại lý phát triển bền vững.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Factory Partners Visual Banner -->
+            <div class="bg-gradient-to-r from-brand-navy to-brand-blue rounded-3xl p-8 text-white relative overflow-hidden shadow-xl">
+                <div class="absolute -right-10 -bottom-10 opacity-10 pointer-events-none">
+                    <i class="fa-solid fa-industry text-[200px]"></i>
+                </div>
+                <div class="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-8">
+                    <div class="space-y-3 max-w-2xl">
+                        <h3 class="text-xl sm:text-2xl font-bold text-brand-gold">HỢP TÁC SẢN XUẤT TỪ CÁC NHÀ MÁY TOP ĐẦU</h3>
+                        <p class="text-sm text-slate-300">
+                            Các dòng phim cách nhiệt độc quyền của chúng tôi được nhập khẩu chính ngạch từ nhà máy danh giá có bề dày công nghệ cao hàng đầu thế giới.
+                        </p>
+                    </div>
+                    <div class="flex flex-wrap items-center gap-6">
+                        <!-- NDFOS South Korea Tag -->
+                        <div class="bg-white/10 border border-white/20 hover:border-brand-gold transition-colors py-4 px-6 rounded-2xl text-center min-w-[150px] flex-1">
+                            <span class="block text-xs text-slate-400 uppercase tracking-widest mb-1">Hàn Quốc</span>
+                            <span class="text-lg font-extrabold tracking-wider text-white">NHÀ MÁY NDFOS</span>
+                        </div>
+                        <!-- Global USA Tag -->
+                        <div class="bg-white/10 border border-white/20 hover:border-brand-gold transition-colors py-4 px-6 rounded-2xl text-center min-w-[150px] flex-1">
+                            <span class="block text-xs text-slate-400 uppercase tracking-widest mb-1">Mỹ (USA)</span>
+                            <span class="text-lg font-extrabold tracking-wider text-white">NHÀ MÁY GLOBAL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="dich-vu" class="py-20 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-blue uppercase tracking-widest text-sm font-extrabold">Dịch Vụ Thi Công</span>
+                <h2 class="text-3xl md:text-4xl font-black mt-2 text-brand-navy">DỊCH VỤ DÁN PHIM CÁCH NHIỆT & SẢN PHẨM KHÁC</h2>
+                <div class="w-24 h-1 bg-brand-gold mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <!-- Primary Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-12">
+                <!-- Service 1: Phim Nhà Kính -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 card-hover border border-slate-100 group flex flex-col md:flex-row h-full">
+                    <div class="md:w-1/2 relative min-h-[220px]">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=600" alt="Phim cách nhiệt nhà kính" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.onerror=null; this.src='https://placehold.co/600x400/1E3E62/FFFFFF?text=Phim+Nha+Kinh'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent md:hidden"></div>
+                        <span class="absolute top-4 left-4 bg-brand-navy text-white text-xs font-bold py-1 px-2.5 rounded-full">CÔNG TRÌNH</span>
+                    </div>
+                    <div class="p-6 md:w-1/2 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-brand-navy mb-2 group-hover:text-brand-blue transition">PHIM CÁCH NHIỆT NHÀ KÍNH</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed mb-4">
+                                Giải pháp chống nóng tối ưu cho căn hộ, chung cư, biệt thự và các tòa nhà kính cao tầng. Ngăn chặn nhiệt lượng mặt trời, giảm điện năng điều hòa đến 30%.
+                            </p>
+                        </div>
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-blue font-bold text-xs inline-flex items-center gap-1.5 hover:text-brand-gold transition mt-auto">
+                            Xem chi tiết dịch vụ <i class="fa-solid fa-angle-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 2: Phim Ô tô -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 card-hover border border-slate-100 group flex flex-col md:flex-row h-full">
+                    <div class="md:w-1/2 relative min-h-[220px]">
+                        <img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&q=80&w=600" alt="Phim cách nhiệt ô tô" class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" onerror="this.onerror=null; this.src='https://placehold.co/600x400/1E3E62/FFFFFF?text=Phim+O+To'">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent md:hidden"></div>
+                        <span class="absolute top-4 left-4 bg-brand-gold text-brand-navy text-xs font-bold py-1 px-2.5 rounded-full">XẾ CƯNG</span>
+                    </div>
+                    <div class="p-6 md:w-1/2 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-xl font-bold text-brand-navy mb-2 group-hover:text-brand-blue transition">PHIM CÁCH NHIỆT Ô TÔ</h3>
+                            <p class="text-xs text-slate-500 leading-relaxed mb-4">
+                                Bảo vệ sức khỏe, chống nắng rát da khi lái xe. Ngăn chặn hoàn toàn tia cực tím nguy hiểm, tăng tính riêng tư sang trọng cho không gian nội thất xế hộp.
+                            </p>
+                        </div>
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-blue font-bold text-xs inline-flex items-center gap-1.5 hover:text-brand-gold transition mt-auto">
+                            Xem chi tiết dịch vụ <i class="fa-solid fa-angle-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mb-8">
+                <span class="text-slate-500 uppercase tracking-widest text-xs font-bold">Các Sản Phẩm Bảo Vệ Khác</span>
+            </div>
+
+            <!-- Other Products Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Other 1: Phim bảo vệ kính -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm card-hover transition-all duration-300 flex flex-col justify-between">
+                    <div class="space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-red-50 text-red-600 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <h4 class="font-bold text-brand-navy text-lg">PHIM BẢO VỆ KÍNH</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            Tăng cường độ chịu lực cơ học của kính, giữ chặt các mảnh vỡ khi có sự cố va đập hay thiên tai gông gió lớn xảy ra, an toàn tuyệt đối.
+                        </p>
+                    </div>
+                    <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-blue text-xs font-bold hover:text-brand-gold transition pt-4 block">Xem chi tiết & báo giá &rarr;</a>
+                </div>
+
+                <!-- Other 2: Dán kính mờ -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm card-hover transition-all duration-300 flex flex-col justify-between">
+                    <div class="space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-eye-slash"></i>
+                        </div>
+                        <h4 class="font-bold text-brand-navy text-lg">DÁN KÍNH MỜ</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            Tạo không gian riêng tư thanh lịch cho văn phòng làm việc, phòng họp, khu tắm rửa gia đình mà vẫn duy trì đầy đủ ánh sáng tự nhiên.
+                        </p>
+                    </div>
+                    <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-blue text-xs font-bold hover:text-brand-gold transition pt-4 block">Xem chi tiết & báo giá &rarr;</a>
+                </div>
+
+                <!-- Other 3: PPF -->
+                <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm card-hover transition-all duration-300 flex flex-col justify-between">
+                    <div class="space-y-3">
+                        <div class="w-12 h-12 rounded-xl bg-yellow-50 text-brand-gold flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h4 class="font-bold text-brand-navy text-lg">PHIM BẢO VỆ SƠN (PPF)</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            Phim dán dẻo cao cấp chống trầy xước nước sơn, tự phục hồi vết xước nhỏ khi gặp nhiệt nóng, giữ xe luôn như mới bóc hộp.
+                        </p>
+                    </div>
+                    <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-blue text-xs font-bold hover:text-brand-gold transition pt-4 block">Xem chi tiết & báo giá &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section id="thuong-hieu" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-blue uppercase tracking-widest text-sm font-extrabold">Bộ Sưu Tập Độc Quyền</span>
+                <h2 class="text-3xl md:text-4xl font-black mt-2 text-brand-navy">04 THƯƠNG HIỆU PHIM HÀNG ĐẦU TẠI NGÔI SAO</h2>
+                <div class="w-24 h-1 bg-brand-gold mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Brand 1: NTECH -->
+                <div class="bg-brand-light rounded-3xl p-6 border border-slate-200/60 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between card-hover">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-black px-2.5 py-1 rounded bg-brand-blue text-white uppercase">Hàn Quốc</span>
+                            <i class="fa-solid fa-certificate text-brand-gold text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-navy">Phim Cách Nhiệt NTECH</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            NTECH được sản xuất tại nhà máy Hàn Quốc NDFOS. Đây là dòng phim phún xạ, tráng phủ kim loại có khả năng ngăn chặn tia UV lên đến <strong>99.9%</strong>, màu phim cực kỳ phong phú & đa dạng.
+                        </p>
+                        <ul class="space-y-1.5 text-xs text-slate-600">
+                            <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Ngăn UV cực đại 99.9%</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Công nghệ phún xạ chân kim</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Màu sắc trung tính, tinh tế</li>
+                        </ul>
+                    </div>
+                    <div class="pt-6 border-t border-slate-200 mt-6">
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="w-full text-center block bg-brand-navy hover:bg-brand-blue text-white text-xs font-bold py-2.5 rounded-lg transition-colors">
+                            Xem Chi Tiết NTECH
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Brand 2: CeraMAX -->
+                <div class="bg-brand-light rounded-3xl p-6 border border-slate-200/60 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between card-hover">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-black px-2.5 py-1 rounded bg-amber-600 text-white uppercase">Siêu Cấp</span>
+                            <i class="fa-solid fa-microchip text-brand-gold text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-navy">Phim Cách Nhiệt CeraMAX</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            CeraMAX sản xuất bằng công nghệ Nano và lọc quang phổ hồng ngoại để bắn các phân tử Ceramic tạo thành các lớp siêu bền vững có khả năng loại bỏ tối đa sự hấp thụ nhiệt độ.
+                        </p>
+                        <ul class="space-y-1.5 text-xs text-slate-600">
+                            <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Nano Ceramic tráng mịn</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Cản nhiệt hoàn hảo đến 99%</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Không nhiễu sóng GPS</li>
+                        </ul>
+                    </div>
+                    <div class="pt-6 border-t border-slate-200 mt-6">
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="w-full text-center block bg-brand-navy hover:bg-brand-blue text-white text-xs font-bold py-2.5 rounded-lg transition-colors">
+                            Xem Chi Tiết CeraMAX
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Brand 3: Global -->
+                <div class="bg-brand-light rounded-3xl p-6 border border-slate-200/60 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between card-hover">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-black px-2.5 py-1 rounded bg-brand-gold text-brand-navy uppercase">TOP 1 USA</span>
+                            <i class="fa-solid fa-flag-usa text-blue-600 text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-navy">Phim Cách Nhiệt Global</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            Phim cách nhiệt cao cấp nhất – TOP 1 USA, nhập khẩu trực tiếp từ Mỹ, với công nghệ siêu co – liên kết chéo <strong>Super Shrink</strong> giúp tăng khả năng bám dính và độ bền dẻo dai.
+                        </p>
+                        <ul class="space-y-1.5 text-xs text-slate-600">
+                            <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Nhập khẩu trực tiếp từ Mỹ</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Công nghệ Super Shrink</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Độ trong suốt quang học cực cao</li>
+                        </ul>
+                    </div>
+                    <div class="pt-6 border-t border-slate-200 mt-6">
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="w-full text-center block bg-brand-navy hover:bg-brand-blue text-white text-xs font-bold py-2.5 rounded-lg transition-colors">
+                            Xem Chi Tiết Global USA
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Brand 4: NDFOS -->
+                <div class="bg-brand-light rounded-3xl p-6 border border-slate-200/60 shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col justify-between card-hover">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-black px-2.5 py-1 rounded bg-slate-600 text-white uppercase">Quốc Tế</span>
+                            <i class="fa-solid fa-globe text-brand-blue text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-brand-navy">Phim Cách Nhiệt NDFOS</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            NDFOS cung cấp phim cách nhiệt cho Hoa Kỳ (Bắc Mỹ), Châu Âu, Châu Á và trên toàn thế giới. NDFOS được phân phối chính ngạch độc quyền tại Việt Nam bởi Ngôi Sao.
+                        </p>
+                        <ul class="space-y-1.5 text-xs text-slate-600">
+                            <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Phân phối độc quyền bởi Ngôi Sao</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Tiêu chuẩn chất lượng toàn cầu</li>
+                            <li><i class="fa-solid fa-check text-green-500 mr-1.5"></i> Chống nứt nẻ, phồng rộp</li>
+                        </ul>
+                    </div>
+                    <div class="pt-6 border-t border-slate-200 mt-6">
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="w-full text-center block bg-brand-navy hover:bg-brand-blue text-white text-xs font-bold py-2.5 rounded-lg transition-colors">
+                            Xem Chi Tiết NDFOS
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dealers & Network Section -->
+    <section id="dai-ly" class="py-20 bg-brand-navy text-white relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Details -->
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-brand-gold uppercase tracking-widest text-sm font-extrabold block">Bảo Phủ Mọi Miền Tổ Quốc</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold uppercase">HỆ THỐNG ĐẠI LÝ TOÀN QUỐC - CÓ MẶT TẠI 63 TỈNH THÀNH</h2>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        Ngôi Sao cam kết mang sản phẩm đến tận tay khách hàng thông qua mạng lưới rộng khắp. Bạn có thể dễ dàng liên hệ để được đội ngũ tư vấn chuyên nghiệp của Ngôi Sao hỗ trợ tức thì.
+                    </p>
+                    
+                    <!-- Call Hotline Banner -->
+                    <div class="bg-white/10 p-6 rounded-2xl border border-white/10 flex items-center space-x-4">
+                        <div class="bg-brand-gold text-brand-navy w-12 h-12 rounded-xl flex items-center justify-center text-xl font-black shrink-0 animate-bounce">
+                            <i class="fa-solid fa-phone-volume"></i>
+                        </div>
+                        <div>
+                            <span class="block text-xs text-slate-400">Số Điện Thoại Tổng Đài (24/7)</span>
+                            <a href="tel:1900633645" class="text-xl sm:text-2xl font-black text-brand-gold hover:underline">1900 63 36 45</a>
+                        </div>
+                    </div>
+
+                    <div>
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="inline-flex items-center space-x-2 text-brand-gold font-bold hover:text-white transition duration-200">
+                            <span>Xem bản đồ chi tiết đại lý toàn quốc</span>
+                            <i class="fa-solid fa-circle-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Offices Interactive Tab Widget -->
+                <div class="lg:col-span-7 bg-white/5 border border-white/10 p-6 sm:p-8 rounded-3xl shadow-xl">
+                    <h3 class="text-lg font-bold mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-map-location-dot text-brand-gold"></i> Địa Chỉ 5 Văn Phòng Đại Diện
+                    </h3>
+                    <p class="text-slate-400 text-xs mb-6">Nhấp chọn khu vực bên dưới để xem địa chỉ liên hệ và số điện thoại chi tiết:</p>
+                    
+                    <!-- Tab buttons -->
+                    <div class="flex flex-wrap gap-2 mb-6">
+                        <button onclick="switchOffice('hn')" id="btn-office-hn" class="office-tab-btn px-4 py-2 text-xs font-bold rounded-lg bg-brand-gold text-brand-navy transition-all duration-300">Hà Nội</button>
+                        <button onclick="switchOffice('dn')" id="btn-office-dn" class="office-tab-btn px-4 py-2 text-xs font-bold rounded-lg bg-white/10 text-slate-300 hover:bg-white/20 transition-all duration-300">Đà Nẵng</button>
+                        <button onclick="switchOffice('hcm')" id="btn-office-hcm" class="office-tab-btn px-4 py-2 text-xs font-bold rounded-lg bg-white/10 text-slate-300 hover:bg-white/20 transition-all duration-300">TP. Hồ Chí Minh</button>
+                        <button onclick="switchOffice('ct')" id="btn-office-ct" class="office-tab-btn px-4 py-2 text-xs font-bold rounded-lg bg-white/10 text-slate-300 hover:bg-white/20 transition-all duration-300">Cần Thơ</button>
+                        <button onclick="switchOffice('pq')" id="btn-office-pq" class="office-tab-btn px-4 py-2 text-xs font-bold rounded-lg bg-white/10 text-slate-300 hover:bg-white/20 transition-all duration-300">Phú Quốc</button>
+                    </div>
+
+                    <!-- Tab Contents -->
+                    <div class="space-y-4">
+                        <!-- HN -->
+                        <div id="office-hn" class="office-content space-y-3">
+                            <h4 class="text-brand-gold font-bold text-base">Văn Phòng Ngôi Sao Hà Nội</h4>
+                            <div class="space-y-2 text-xs text-slate-300">
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-location-dot mt-0.5 text-brand-gold"></i> <span>29 Phố Lộc, Phường Xuân Đỉnh, TP. Hà Nội</span></p>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-phone mt-0.5 text-brand-gold"></i> <span>0902 258 589 | (024) 6 29 29 815 / 3514 0904</span></p>
+                            </div>
+                        </div>
+                        <!-- DN -->
+                        <div id="office-dn" class="office-content space-y-3 hidden">
+                            <h4 class="text-brand-gold font-bold text-base">Văn Phòng Ngôi Sao Đà Nẵng</h4>
+                            <div class="space-y-2 text-xs text-slate-300">
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-location-dot mt-0.5 text-brand-gold"></i> <span>106 Duy Tân, Phường Hoà Cường, TP. Đà Nẵng</span></p>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-phone mt-0.5 text-brand-gold"></i> <span>0905 82 82 32 | (0236) 3616 452 / 3616 552</span></p>
+                            </div>
+                        </div>
+                        <!-- HCM -->
+                        <div id="office-hcm" class="office-content space-y-3 hidden">
+                            <h4 class="text-brand-gold font-bold text-base">Văn Phòng Ngôi Sao Hồ Chí Minh</h4>
+                            <div class="space-y-2 text-xs text-slate-300">
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-location-dot mt-0.5 text-brand-gold"></i> <span>590/E6 Cách Mạng Tháng Tám, Phường Nhiêu Lộc, TP. HCM</span></p>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-phone mt-0.5 text-brand-gold"></i> <span>0909 808 993 | (028) 3 990 7783 / 3 990 7784</span></p>
+                            </div>
+                        </div>
+                        <!-- CT -->
+                        <div id="office-ct" class="office-content space-y-3 hidden">
+                            <h4 class="text-brand-gold font-bold text-base">Văn Phòng Ngôi Sao Cần Thơ</h4>
+                            <div class="space-y-2 text-xs text-slate-300">
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-location-dot mt-0.5 text-brand-gold"></i> <span>Số 36 - 37 TTTM 622, Đ. Nguyễn Đệ, Phường Bình Thủy, Cần Thơ</span></p>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-phone mt-0.5 text-brand-gold"></i> <span>093 202 1977</span></p>
+                            </div>
+                        </div>
+                        <!-- PQ -->
+                        <div id="office-pq" class="office-content space-y-3 hidden">
+                            <h4 class="text-brand-gold font-bold text-base">VPĐD Ngôi Sao Phú Quốc</h4>
+                            <div class="space-y-2 text-xs text-slate-300">
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-location-dot mt-0.5 text-brand-gold"></i> <span>ĐT975 - Cao tốc An Thới, P. An Thới, TP. Phú Quốc</span></p>
+                                <p class="flex items-start gap-2"><i class="fa-solid fa-phone mt-0.5 text-brand-gold"></i> <span>0773 76 86 96</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="cong-trinh" class="py-20 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-blue uppercase tracking-widest text-sm font-extrabold">Công Trình Tiêu Biểu</span>
+                <h2 class="text-3xl md:text-4xl font-black mt-2 text-brand-navy">CÔNG TRÌNH NHÀ KÍNH NỔI BẬT ĐÃ THI CÔNG</h2>
+                <div class="w-24 h-1 bg-brand-gold mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/60 flex flex-col justify-between group">
+                    <div class="relative min-h-[220px]">
+                        <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&q=80&w=600" alt="Asiana Plaza" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x400/0B192C/FFFFFF?text=Asiana+Plaza'">
+                        <div class="absolute top-4 left-4 bg-brand-blue text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">NTECH</div>
+                        <!-- Calendar Badge -->
+                        <div class="absolute top-4 right-4 bg-white rounded-xl shadow-md p-1.5 text-center min-w-[50px]">
+                            <span class="block text-xs font-extrabold text-brand-navy">30</span>
+                            <span class="block text-[9px] text-slate-500 font-bold uppercase">Th5</span>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-bold text-brand-navy line-clamp-2">SILVER GRAY – NTECH – Dán mái đón Trung tâm Hội nghị và Tiệc cưới Asiana Plaza</h3>
+                            <p class="text-xs text-slate-500">Giảm thiểu bức xạ mặt trời trực tiếp cho toàn bộ sảnh tiệc đón khách ngoài trời, đảm bảo thẩm mỹ kính cao cấp.</p>
+                        </div>
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-blue hover:text-brand-gold font-bold text-xs inline-flex items-center gap-1.5 transition pt-4">
+                            Xem hình ảnh thực tế <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/60 flex flex-col justify-between group">
+                    <div class="relative min-h-[220px]">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&q=80&w=600" alt="PHP 05BK" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x400/0B192C/FFFFFF?text=Office+District+3'">
+                        <div class="absolute top-4 left-4 bg-brand-blue text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">NTECH</div>
+                        <!-- Calendar Badge -->
+                        <div class="absolute top-4 right-4 bg-white rounded-xl shadow-md p-1.5 text-center min-w-[50px]">
+                            <span class="block text-xs font-extrabold text-brand-navy">22</span>
+                            <span class="block text-[9px] text-slate-500 font-bold uppercase">Th5</span>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-bold text-brand-navy line-clamp-2">PHP 05BK – NTECH – Dán kính văn phòng quận 3</h3>
+                            <p class="text-xs text-slate-500">Chống chói hoàn hảo cho màn hình máy tính của CBNV làm việc cạnh cửa sổ, bảo vệ thị lực và tăng hiệu quả công việc.</p>
+                        </div>
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-blue hover:text-brand-gold font-bold text-xs inline-flex items-center gap-1.5 transition pt-4">
+                            Xem hình ảnh thực tế <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/60 flex flex-col justify-between group">
+                    <div class="relative min-h-[220px]">
+                        <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&q=80&w=600" alt="Can Tho Villa" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x400/0B192C/FFFFFF?text=Can+Tho+Villa'">
+                        <div class="absolute top-4 left-4 bg-amber-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">CERAMAX</div>
+                        <!-- Calendar Badge -->
+                        <div class="absolute top-4 right-4 bg-white rounded-xl shadow-md p-1.5 text-center min-w-[50px]">
+                            <span class="block text-xs font-extrabold text-brand-navy">22</span>
+                            <span class="block text-[9px] text-slate-500 font-bold uppercase">Th5</span>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-bold text-brand-navy line-clamp-2">MAX 50 – CERAMAX – Dán phim cách nhiệt biệt thự Cần Thơ</h3>
+                            <p class="text-xs text-slate-500">Bảo vệ nội thất gỗ đắt đỏ chống tia cực tím gây bạc màu, giữ trọn view nhìn thoáng đãng và rộng rãi cho biệt thự vườn.</p>
+                        </div>
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-blue hover:text-brand-gold font-bold text-xs inline-flex items-center gap-1.5 transition pt-4">
+                            Xem hình ảnh thực tế <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/60 flex flex-col justify-between group">
+                    <div class="relative min-h-[220px]">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=600" alt="DN 25 House" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x400/0B192C/FFFFFF?text=Residential'">
+                        <div class="absolute top-4 left-4 bg-brand-blue text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">NTECH</div>
+                        <!-- Calendar Badge -->
+                        <div class="absolute top-4 right-4 bg-white rounded-xl shadow-md p-1.5 text-center min-w-[50px]">
+                            <span class="block text-xs font-extrabold text-brand-navy">22</span>
+                            <span class="block text-[9px] text-slate-500 font-bold uppercase">Th5</span>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-bold text-brand-navy line-clamp-2">DN 25 – NTECH – Dán phim cách nhiệt nhà ở</h3>
+                            <p class="text-xs text-slate-500">Giảm ngay 5-7 độ C nhiệt độ phòng tiếp xúc nắng tây hằng ngày, nâng tầm chất lượng nghỉ ngơi thư thái cho gia đình.</p>
+                        </div>
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-blue hover:text-brand-gold font-bold text-xs inline-flex items-center gap-1.5 transition pt-4">
+                            Xem hình ảnh thực tế <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/60 flex flex-col justify-between group">
+                    <div class="relative min-h-[220px]">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=600" alt="Penthouse Vinh Hoi" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x400/0B192C/FFFFFF?text=Penthouse+Vinh+Hoi'">
+                        <div class="absolute top-4 left-4 bg-amber-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">CERAMAX</div>
+                        <!-- Calendar Badge -->
+                        <div class="absolute top-4 right-4 bg-white rounded-xl shadow-md p-1.5 text-center min-w-[50px]">
+                            <span class="block text-xs font-extrabold text-brand-navy">07</span>
+                            <span class="block text-[9px] text-slate-500 font-bold uppercase">Th3</span>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-bold text-brand-navy line-clamp-2">MAX50 – CeraMAX – Penthouse Duplex Chung cư Vĩnh Hội, HCM</h3>
+                            <p class="text-xs text-slate-500">Chống nóng tầng mái căn hộ penthouse đắt đỏ bậc nhất quận 4, duy trì tính mỹ thuật kính trong suốt lấp lánh nguyên bản.</p>
+                        </div>
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-blue hover:text-brand-gold font-bold text-xs inline-flex items-center gap-1.5 transition pt-4">
+                            Xem hình ảnh thực tế <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-slate-200/60 flex flex-col justify-between group">
+                    <div class="relative min-h-[220px]">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&q=80&w=600" alt="The Galleria Residence" class="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.onerror=null; this.src='https://placehold.co/600x400/0B192C/FFFFFF?text=The+Galleria'">
+                        <div class="absolute top-4 left-4 bg-amber-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-md">CERAMAX</div>
+                        <!-- Calendar Badge -->
+                        <div class="absolute top-4 right-4 bg-white rounded-xl shadow-md p-1.5 text-center min-w-[50px]">
+                            <span class="block text-xs font-extrabold text-brand-navy">07</span>
+                            <span class="block text-[9px] text-slate-500 font-bold uppercase">Th3</span>
+                        </div>
+                    </div>
+                    <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="text-lg font-bold text-brand-navy line-clamp-2">MAX50 – CeraMAX – Tòa nhà The Galleria Residence, Thủ Đức</h3>
+                            <p class="text-xs text-slate-500">Phủ chống nắng toàn bộ khối văn phòng ban quản lý và phòng chờ VIP, ngăn tia UV làm tổn thương da và lóa mắt nhân viên.</p>
+                        </div>
+                        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-blue hover:text-brand-gold font-bold text-xs inline-flex items-center gap-1.5 transition pt-4">
+                            Xem hình ảnh thực tế <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events & Activities Section -->
+    <section id="tin-tuc" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-blue uppercase tracking-widest text-sm font-extrabold">Sự Kiện & Cẩm Nang</span>
+                <h2 class="text-3xl md:text-4xl font-black mt-2 text-brand-navy">HOẠT ĐỘNG & SỰ KIỆN KHUYẾN MÃI NỔI BẬT</h2>
+                <div class="w-24 h-1 bg-brand-gold mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Blog 1 -->
+                <div class="bg-brand-light p-6 rounded-3xl border border-slate-200/70 hover:shadow-xl transition-all duration-300 card-hover flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between text-xs text-slate-400">
+                            <span class="bg-brand-gold/20 text-brand-navy font-bold py-1 px-3 rounded-full">SỰ KIỆN LỚN</span>
+                            <span>25 Th4</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-brand-navy line-clamp-2 hover:text-brand-blue transition">
+                            Thông báo chương trình: BÁN PHIM CÁCH NHIỆT – KHÁM PHÁ THẾ GIỚI 2025
+                        </h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            Cơ hội du lịch thế giới siêu khủng dành cho các Đại lý xuất sắc trong năm 2025 do Ngôi Sao tài trợ toàn phần. Đẩy mạnh doanh số, đón quà cực khủng.
+                        </p>
+                    </div>
+                    <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-blue font-bold text-xs hover:text-brand-gold transition mt-6 block">Đọc thông báo chính thức &rarr;</a>
+                </div>
+
+                <!-- Blog 2 -->
+                <div class="bg-brand-light p-6 rounded-3xl border border-slate-200/70 hover:shadow-xl transition-all duration-300 card-hover flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between text-xs text-slate-400">
+                            <span class="bg-blue-100 text-brand-blue font-bold py-1 px-3 rounded-full">PHONG THỦY XE</span>
+                            <span>26 Th6</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-brand-navy line-clamp-2 hover:text-brand-blue transition">
+                            Hướng dẫn cách cúng xe mới mua về chuẩn phong thủy năm nay
+                        </h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            Cẩm nang sắm sửa mâm lễ, chuẩn bị văn khấn thành tâm khi rước xế cưng về nhà để cả năm đi đường thuận lợi, bình an vô sự và mang tài lộc dồi dào.
+                        </p>
+                    </div>
+                    <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-blue font-bold text-xs hover:text-brand-gold transition mt-6 block">Xem hướng dẫn chi tiết &rarr;</a>
+                </div>
+
+                <!-- Blog 3 -->
+                <div class="bg-brand-light p-6 rounded-3xl border border-slate-200/70 hover:shadow-xl transition-all duration-300 card-hover flex flex-col justify-between">
+                    <div class="space-y-4">
+                        <div class="flex items-center justify-between text-xs text-slate-400">
+                            <span class="bg-emerald-100 text-emerald-800 font-bold py-1 px-3 rounded-full">DỊCH VỤ XE</span>
+                            <span>26 Th6</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-brand-navy line-clamp-2 hover:text-brand-blue transition">
+                            Văn khấn cúng xe mùng 2 và mùng 16 hàng tháng đón lộc, giải xui cho xe dịch vụ
+                        </h3>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            Chia sẻ bài văn khấn cổ truyền chuẩn xác và các điều cần lưu ý đối với bác tài chạy xe khách, taxi công nghệ giúp mua may bán đắt, khách đi mến phục.
+                        </p>
+                    </div>
+                    <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-blue font-bold text-xs hover:text-brand-gold transition mt-6 block">Xem bài cúng mẫu &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Press & Feedback Section -->
+    <section class="py-20 bg-brand-light border-t border-slate-200/60">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Press Grid Section -->
+            <div class="mb-20">
+                <div class="text-center mb-10">
+                    <span class="text-brand-blue uppercase tracking-widest text-xs font-bold block mb-2">Truyền Thông Uy Tín</span>
+                    <h3 class="text-2xl font-bold text-brand-navy">BÁO CHÍ NÓI VỀ NGÔI SAO</h3>
+                    <div class="w-12 h-1 bg-brand-gold mx-auto mt-2 rounded"></div>
+                </div>
+                <!-- Interactive grid of major media sites logos simulated -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 items-center justify-items-center opacity-70">
+                    <div class="bg-white p-4 rounded-xl border border-slate-200 text-center font-bold text-slate-500 hover:opacity-100 transition w-full">VnExpress</div>
+                    <div class="bg-white p-4 rounded-xl border border-slate-200 text-center font-bold text-slate-500 hover:opacity-100 transition w-full">Dân Trí</div>
+                    <div class="bg-white p-4 rounded-xl border border-slate-200 text-center font-bold text-slate-500 hover:opacity-100 transition w-full">Tuổi Trẻ</div>
+                    <div class="bg-white p-4 rounded-xl border border-slate-200 text-center font-bold text-slate-500 hover:opacity-100 transition w-full">AutoPro</div>
+                </div>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-brand-blue uppercase tracking-widest text-sm font-extrabold block">Đánh Giá Từ Khách Hàng</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-brand-navy">CẢM ƠN 10.000+ KHÁCH HÀNG ĐÃ ĐỒNG HÀNH</h2>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Chân thành cảm ơn gần 10.000 khách hàng cá nhân và doanh nghiệp của Ngôi Sao đã luôn tin tưởng, lựa chọn và đồng hành cùng chúng tôi trong suốt gần 20 năm qua. Chúng tôi nỗ lực tốt hơn mỗi ngày.
+                    </p>
+                    <div class="flex items-center space-x-1 text-brand-gold text-lg">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <span class="text-slate-700 font-bold text-sm ml-2">5.0 / 5.0 sao (Đại lý đánh giá)</span>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Feedback item 1 -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200/50 shadow-sm relative">
+                        <div class="absolute -top-3 -left-3 bg-brand-gold text-brand-navy w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold shadow">
+                            “
+                        </div>
+                        <p class="text-xs text-slate-500 italic leading-relaxed mb-4">
+                            "Sau khi dán dòng phim CeraMAX cho tòa nhà kính của công ty, nhiệt độ phòng giảm hẳn rõ rệt, điều hòa không còn phải hoạt động hết công suất liên tục nữa. Điện năng tiết kiệm đáng kể."
+                        </p>
+                        <div>
+                            <span class="block text-xs font-bold text-brand-navy">Anh Nguyễn Hoàng Nam</span>
+                            <span class="block text-[10px] text-slate-400">Quản lý kỹ thuật Tòa nhà, HCM</span>
+                        </div>
+                    </div>
+
+                    <!-- Feedback item 2 -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200/50 shadow-sm relative">
+                        <div class="absolute -top-3 -left-3 bg-brand-gold text-brand-navy w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold shadow">
+                            “
+                        </div>
+                        <p class="text-xs text-slate-500 italic leading-relaxed mb-4">
+                            "Tôi dán phim Global cho xế cưng 7 chỗ. Đi nắng không còn bị rát tay và lóa mắt nữa. Điểm đặc biệt là màu phim rất tinh tế, riêng tư từ bên ngoài nhìn vào nhưng cực kỳ sáng rõ từ bên trong."
+                        </p>
+                        <div>
+                            <span class="block text-xs font-bold text-brand-navy">Chị Lê Hoàng Yến</span>
+                            <span class="block text-[10px] text-slate-400">Bác tài xe gia đình, Hà Nội</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Consultation Section -->
+    <section id="tu-van" class="py-20 bg-gradient-to-br from-brand-navy to-brand-blue text-white relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <span class="text-brand-gold uppercase tracking-widest text-sm font-extrabold block mb-2">Đăng Ký Đặt Lịch Hẹn</span>
+            <h2 class="text-3xl sm:text-4xl font-black mb-4 uppercase">NHẬN TƯ VẤN MIỄN PHÍ TỪ ĐỘI NGŨ NGÔI SAO</h2>
+            <p class="text-slate-300 text-sm max-w-2xl mx-auto mb-10 leading-relaxed">
+                Hãy để lại thông tin của bạn. Đội ngũ chuyên gia kỹ thuật dán phim cách nhiệt của chúng tôi tại văn phòng gần nhất sẽ liên hệ hỗ trợ bạn đo đạc kính thực tế và tư vấn gói ưu đãi nhất.
+            </p>
+
+            <!-- Success Alert Simulated -->
+            <div id="booking-success" class="hidden bg-emerald-500 text-white p-4 rounded-xl mb-6 font-bold text-sm">
+                <i class="fa-solid fa-circle-check mr-2"></i> Gửi thông tin thành công! Chúng tôi sẽ gọi lại ngay lập tức.
+            </div>
+
+            <!-- Booking Form -->
+            <form id="consultation-form" onsubmit="handleFormSubmit(event)" class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-slate-800 text-left">
+                <div class="space-y-1">
+                    <label class="block text-xs font-bold text-slate-300">Họ và tên của bạn</label>
+                    <input type="text" required id="form-name" class="w-full bg-white border border-slate-300 rounded-xl py-3 px-4 text-sm focus:outline-none focus:ring-2 focus:ring-brand-gold" placeholder="Ví dụ: Nguyễn Văn A">
+                </div>
+                <div class="space-y-1">
+                    <label class="block text-xs font-bold text-slate-300">Số điện thoại liên hệ</label>
+                    <input type="tel" required id="form-phone" class="w-full bg-white border border-slate-300 rounded-xl py-3 px-4 text-sm focus:outline-none focus:ring-2 focus:ring-brand-gold" placeholder="Ví dụ: 090 123 4567">
+                </div>
+                <div class="space-y-1">
+                    <label class="block text-xs font-bold text-slate-300">Nhu cầu thi công dán phim</label>
+                    <select id="form-service" class="w-full bg-white border border-slate-300 rounded-xl py-3 px-4 text-sm focus:outline-none focus:ring-2 focus:ring-brand-gold">
+                        <option value="oto">Phim cách nhiệt cho Ô tô</option>
+                        <option value="nhakinh">Phim cách nhiệt cho Nhà Kính</option>
+                        <option value="khac">Phim bảo vệ kính / PPF / Mờ</option>
+                        <option value="daily">Đăng ký làm Đại lý nhượng quyền</option>
+                    </select>
+                </div>
+                <div class="sm:col-span-3 pt-4">
+                    <button type="submit" class="w-full bg-brand-gold hover:bg-yellow-400 text-brand-navy font-bold py-4 rounded-xl shadow-lg transition duration-200 uppercase text-sm tracking-widest">
+                        GỬI YÊU CẦU CHO CHÚNG TÔI
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-brand-navy text-slate-400 text-xs pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <!-- Col 1: Brand Info -->
+                <div class="space-y-4">
+                    <a href="https://phimcachnhiet.com.vn/" target="_blank" class="flex items-center space-x-3">
+                        <div class="bg-brand-gold p-2 rounded-xl">
+                            <svg class="w-5 h-5 text-brand-navy" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
+                            </svg>
+                        </div>
+                        <span class="text-white font-extrabold tracking-wider text-base uppercase">NGÔI SAO</span>
+                    </a>
+                    <p class="leading-relaxed text-slate-400">
+                        Được thành lập từ năm 2007, Phim cách nhiệt Ngôi Sao luôn là đơn vị mang đến giải pháp chống nóng hiệu quả, tiết kiệm năng lượng cho công trình nhà kính và ô tô tại Việt Nam.
+                    </p>
+                    <div class="pt-4 space-y-2">
+                        <span class="block text-white font-semibold uppercase">Liên Hệ Chúng Tôi</span>
+                        <p class="flex items-center gap-1.5"><i class="fa-solid fa-phone text-brand-gold"></i> <a href="tel:1900633645" class="hover:text-white">1900 63 36 45</a></p>
+                        <p class="flex items-center gap-1.5"><i class="fa-solid fa-envelope text-brand-gold"></i> <a href="mailto:ngoisao@phimcachnhiet.com.vn" class="hover:text-white">ngoisao@phimcachnhiet.com.vn</a></p>
+                        <p class="flex items-center gap-1.5"><i class="fa-solid fa-circle-nodes text-brand-gold"></i> <a href="https://phimcachnhiet.com.vn/" target="_blank" class="hover:text-white underline">Zalo Official Account</a></p>
+                    </div>
+                </div>
+
+                <!-- Col 2: Addresses -->
+                <div class="space-y-4 lg:col-span-2">
+                    <span class="block text-white font-semibold uppercase text-sm border-b border-slate-800 pb-2">Hệ Thống Văn Phòng</span>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="space-y-1">
+                            <span class="font-bold text-slate-200 block text-xs">Ngôi Sao Hà Nội</span>
+                            <p class="text-slate-400">29 Phố Lộc, Phường Xuân Đỉnh, TP. Hà Nội</p>
+                            <p class="text-brand-gold font-medium">0902 258 589</p>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="font-bold text-slate-200 block text-xs">Ngôi Sao Đà Nẵng</span>
+                            <p class="text-slate-400">106 Duy Tân, Phường Hoà Cường, TP. Đà Nẵng</p>
+                            <p class="text-brand-gold font-medium">0905 82 82 32</p>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="font-bold text-slate-200 block text-xs">Ngôi Sao Hồ Chí Minh</span>
+                            <p class="text-slate-400">590/E6 Cách Mạng Tháng Tám, P. Nhiêu Lộc, TP. HCM</p>
+                            <p class="text-brand-gold font-medium">0909 808 993</p>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="font-bold text-slate-200 block text-xs">Ngôi Sao Cần Thơ</span>
+                            <p class="text-slate-400">Số 36-37 TTTM 622, Đ. Nguyễn Đệ, P. Bình Thủy, Cần Thơ</p>
+                            <p class="text-brand-gold font-medium">093 202 1977</p>
+                        </div>
+                        <div class="space-y-1 sm:col-span-2">
+                            <span class="font-bold text-slate-200 block text-xs">VPĐD Phú Quốc</span>
+                            <p class="text-slate-400">ĐT975 - Cao tốc An Thới, P. An Thới, TP. Phú Quốc</p>
+                            <p class="text-brand-gold font-medium">0773 76 86 96</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Col 3: Policies & Knowledge -->
+                <div class="space-y-4">
+                    <span class="block text-white font-semibold uppercase text-sm border-b border-slate-800 pb-2">Chính Sách & Kiến Thức</span>
+                    <div class="grid grid-cols-1 gap-4">
+                        <!-- Policies -->
+                        <div class="space-y-1.5">
+                            <span class="font-bold text-slate-200 block text-xs">CHÍNH SÁCH VÀ ĐIỀU KHOẢN</span>
+                            <ul class="space-y-1 text-slate-400">
+                                <li><a href="https://phimcachnhiet.com.vn/" target="_blank" class="hover:text-brand-gold">Chính sách bảo hành</a></li>
+                                <li><a href="https://phimcachnhiet.com.vn/" target="_blank" class="hover:text-brand-gold">Chính sách kiểm hàng</a></li>
+                                <li><a href="https://phimcachnhiet.com.vn/" target="_blank" class="hover:text-brand-gold">Chính sách đổi trả và hoàn tiền</a></li>
+                                <li><a href="https://phimcachnhiet.com.vn/" target="_blank" class="hover:text-brand-gold">Chính sách giải quyết tranh chấp khiếu nại</a></li>
+                                <li><a href="https://phimcachnhiet.com.vn/" target="_blank" class="hover:text-brand-gold">Chính sách bảo vệ thông tin cá nhân</a></li>
+                                <li><a href="https://phimcachnhiet.com.vn/" target="_blank" class="hover:text-brand-gold">Cơ chế, quy trình rà soát và kiểm duyệt thông tin</a></li>
+                            </ul>
+                        </div>
+                        <!-- Knowledge -->
+                        <div class="space-y-1.5">
+                            <span class="font-bold text-slate-200 block text-xs">KIẾN THỨC VÀ TIN TỨC</span>
+                            <ul class="space-y-1 text-slate-400">
+                                <li><a href="https://phimcachnhiet.com.vn/" target="_blank" class="hover:text-brand-gold">Thi công phim cách nhiệt</a></li>
+                                <li><a href="https://phimcachnhiet.com.vn/" target="_blank" class="hover:text-brand-gold">Kiến thức phim (Ô tô, Kiến trúc, Năng lượng)</a></li>
+                                <li><a href="https://phimcachnhiet.com.vn/" target="_blank" class="hover:text-brand-gold">Tin tức sự kiện & Tuyển dụng</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Line -->
+            <div class="border-t border-slate-800 pt-8 mt-8 text-center flex flex-col sm:flex-row justify-between items-center gap-4 text-slate-500">
+                <p>&copy; 2026 CÔNG TY PHIM CÁCH NHIỆT NGÔI SAO. Bảo lưu mọi quyền.</p>
+                <p>Website thiết kế nâng cao tích hợp hệ sinh thái <a href="https://phimcachnhiet.com.vn/" target="_blank" class="text-brand-gold hover:underline">Phimcachnhiet.com.vn</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Widgets -->
+    <div class="fixed bottom-6 right-6 z-40 flex flex-col space-y-3">
+        <!-- Zalo Quick link -->
+        <a href="https://phimcachnhiet.com.vn/" target="_blank" class="bg-blue-600 hover:bg-blue-700 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform hover:scale-110 transition duration-300" title="Zalo Chat">
+            <span class="font-extrabold text-sm tracking-tighter">Zalo</span>
+        </a>
+        <!-- Call Quick Hotline -->
+        <a href="tel:1900633645" class="bg-brand-gold text-brand-navy hover:bg-yellow-400 w-12 h-12 rounded-full flex items-center justify-center shadow-lg transform hover:scale-110 transition duration-300 animate-pulse" title="Gọi ngay">
+            <i class="fa-solid fa-phone text-lg"></i>
+        </a>
+        <!-- Back To Top button -->
+        <button onclick="scrollToTop()" class="bg-brand-navy text-slate-300 hover:text-white hover:bg-brand-blue w-12 h-12 rounded-full flex items-center justify-center shadow-lg border border-slate-700 transform hover:scale-110 transition duration-300" title="Lên đầu trang">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Interactive Logic Scripts -->
+    <script>
+        // Toggle mobile menu
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Auto close mobile menu when clicking any link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Quote Tab Switching logic
+        let currentQuoteTab = 'car';
+        
+        function switchQuoteTab(tab) {
+            currentQuoteTab = tab;
+            const tabCar = document.getElementById('tab-car');
+            const tabHome = document.getElementById('tab-home');
+            const calcCar = document.getElementById('calc-car');
+            const calcHome = document.getElementById('calc-home');
+            
+            if (tab === 'car') {
+                tabCar.className = "flex-1 py-2 text-center text-xs font-bold rounded-md bg-brand-gold text-brand-navy transition-all duration-300";
+                tabHome.className = "flex-1 py-2 text-center text-xs font-bold rounded-md text-slate-300 hover:text-white transition-all duration-300";
+                calcCar.classList.remove('hidden');
+                calcHome.classList.add('hidden');
+            } else {
+                tabHome.className = "flex-1 py-2 text-center text-xs font-bold rounded-md bg-brand-gold text-brand-navy transition-all duration-300";
+                tabCar.className = "flex-1 py-2 text-center text-xs font-bold rounded-md text-slate-300 hover:text-white transition-all duration-300";
+                calcHome.classList.remove('hidden');
+                calcCar.classList.add('hidden');
+            }
+            calculateLivePrice();
+        }
+
+        // Live calculation logic helper
+        function calculateLivePrice() {
+            const priceResult = document.getElementById('price-result');
+            
+            if (currentQuoteTab === 'car') {
+                const carType = document.getElementById('car-type').value;
+                const carPos = document.getElementById('car-position').value;
+                
+                let basePriceMin = 4500000;
+                let basePriceMax = 7500000;
+
+                if (carType === '4-luxury') {
+                    basePriceMin = 7500000; basePriceMax = 1100000;
+                } else if (carType === '7') {
+                    basePriceMin = 5500000; basePriceMax = 8800000;
+                } else if (carType === '7-luxury') {
+                    basePriceMin = 9500000; basePriceMax = 13500000;
+                } else if (carType === 'global-premium') {
+                    basePriceMin = 12000000; basePriceMax = 18000000;
+                }
+
+                // Apply position factors
+                if (carPos === 'windshield') {
+                    basePriceMin = Math.round(basePriceMin * 0.35);
+                    basePriceMax = Math.round(basePriceMax * 0.35);
+                } else if (carPos === 'sides') {
+                    basePriceMin = Math.round(basePriceMin * 0.65);
+                    basePriceMax = Math.round(basePriceMax * 0.65);
+                }
+
+                priceResult.innerText = `${basePriceMin.toLocaleString('vi-VN')}đ - ${basePriceMax.toLocaleString('vi-VN')}đ`;
+
+            } else {
+                const glassArea = parseInt(document.getElementById('glass-area').value) || 0;
+                const option = document.getElementById('home-option').value;
+                
+                let pricePerM2 = 250000; // NTECH base
+                if (option === 'ceramax') {
+                    pricePerM2 = 450000;
+                } else if (option === 'safety') {
+                    pricePerM2 = 650000;
+                }
+
+                const calculatedTotal = glassArea * pricePerM2;
+                const calcMax = calculatedTotal * 1.2; // buffer
+
+                priceResult.innerText = `${calculatedTotal.toLocaleString('vi-VN')}đ - ${Math.round(calcMax).toLocaleString('vi-VN')}đ`;
+            }
+        }
+
+        // Add event listeners for dynamic calculator auto-updates
+        document.getElementById('car-type').addEventListener('change', calculateLivePrice);
+        document.getElementById('car-position').addEventListener('change', calculateLivePrice);
+        document.getElementById('glass-area').addEventListener('input', calculateLivePrice);
+        document.getElementById('home-option').addEventListener('change', calculateLivePrice);
+
+        // Office tab switching
+        function switchOffice(officeId) {
+            // Hide all office contents
+            const contents = document.querySelectorAll('.office-content');
+            contents.forEach(content => content.classList.add('hidden'));
+
+            // Show targets
+            document.getElementById(`office-${officeId}`).classList.remove('hidden');
+
+            // Reset tab styles
+            const buttons = document.querySelectorAll('.office-tab-btn');
+            buttons.forEach(btn => {
+                btn.className = "office-tab-btn px-4 py-2 text-xs font-bold rounded-lg bg-white/10 text-slate-300 hover:bg-white/20 transition-all duration-300";
+            });
+
+            // Set active style
+            document.getElementById(`btn-office-${officeId}`).className = "office-tab-btn px-4 py-2 text-xs font-bold rounded-lg bg-brand-gold text-brand-navy transition-all duration-300";
+        }
+
+        // Form submission Simulation
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            const successAlert = document.getElementById('booking-success');
+            
+            // Collect info
+            const name = document.getElementById('form-name').value;
+            const phone = document.getElementById('form-phone').value;
+            const service = document.getElementById('form-service').value;
+
+            console.log("Đăng ký nhận tư vấn cách nhiệt:", { name, phone, service });
+
+            successAlert.classList.remove('hidden');
+            document.getElementById('consultation-form').reset();
+
+            // Auto scroll to target alert view nicely
+            successAlert.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+            // Hide alert after 5s
+            setTimeout(() => {
+                successAlert.classList.add('hidden');
+            }, 6000);
+        }
+
+        // Instant simulation submission from calculator card
+        function submitQuote() {
+            const quoteText = document.getElementById('price-result').innerText;
+            // Autofill the name and scroll to consultation form block
+            document.getElementById('form-name').value = "Khách xem báo giá";
+            document.getElementById('form-phone').focus();
+            document.getElementById('tu-van').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Back to top scrolling tool
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Initialize calculations once loaded
+        window.onload = function() {
+            calculateLivePrice();
+        }
+    </script>
+</body>
+</html>
